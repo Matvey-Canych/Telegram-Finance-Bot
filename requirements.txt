@@ -1,0 +1,8 @@
+pyTelegramBotAPI
+pandas
+matplotlib
+moexalgo
+requests
+openpyxl
+python-dotenv
+httpx
